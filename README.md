@@ -8,11 +8,9 @@ El objetivo principal es aplicar los conceptos de programación imperativa visto
 
 ## 👥 Integrantes del Grupo
 
-| Rol | Nombre y Apellido |
-| :--- | :--- |
-| Integrante 1 | Enzo, Correa Cravo |
-| Integrante 2 | Sacha, Bronstein |
-| Integrante 3 | Tadeo, Raffaeli |
+Enzo Correa Cravo,
+Sacha Bronstein,
+Tadeo Raffaeli.
 
 ---
 
@@ -29,7 +27,7 @@ Este proyecto utiliza varios archivos provistos por la cátedra. La lógica del 
 
 ---
 
-## 📌 Pautas de Entrega (CRÍTICO)
+## Pautas de Entrega
 
 La entrega debe cumplir con los siguientes puntos para ser considerada válida:
 
@@ -46,7 +44,7 @@ La entrega debe cumplir con los siguientes puntos para ser considerada válida:
 
 EN el TP se evaluarán las siguientes características del código:
 
-* **Correctitud:** Todos los ejercicios deben respetar su especificación.
+* **Correctitud:** Todos los ejercicios deben respetar su espcificación.
 * **Declaratividad:** Nombres de variables, funciones y parámetros apropiados. Evitar `break` o múltiples `returns`.
 * **Modularización:** Evitar repetir código. Usar procedimientos/funciones adecuadamente. **Evitar a toda costa más de un nivel de anidamiento en el código**.
 * **Documentación:** Uso obligatorio de **docstrings** para los 5 problemas principales (describiendo parámetros, retorno y qué hace la función, y precondiciones). Los comentarios (`#`) no son documentación.
