@@ -1,3 +1,5 @@
+* Este repositório foi feito com a única intenção de compartilhar no meu perfil. Portanto, possui somente a versão final do projeto.
+
 # 🚢 TP: Batalla Naval - Introducción a la Programación
 
 ## 📚 Contexto del Proyecto
